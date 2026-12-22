@@ -18,6 +18,8 @@ Here's the route. **Part 1** covers what digital clay is, choosing an app and ha
 
 ## Part 1: Digital Clay Basics
 
+<style>p:has(> img) { break-after: avoid; page-break-after: avoid; }</style>
+
 ### 1. Why Sculpt Digitally? (And the 90-Second History Lesson)
 
 Clay is one of the oldest art materials there is, and it's still great. So why do it on glass?
@@ -1308,7 +1310,7 @@ Your printer's and resin's own documentation wins over this table. Nomad's voxel
 - Hollow anything chunkier than about 10 mm.
 - Give it **at least two holes** of 3–4 mm or more: one near the build plate to let air in, one at the opposite low point to let resin out.
 - Leave **no sealed pockets**. Trapped resin can leak or crack the print weeks later.
-- Hide the holes in the base.
+- Put holes where they won't show: the base first, then somewhere hidden, such as behind a horn or under the jaw. Which end is "low" depends on how the model sits on the printer, so choose the orientation before you place them.
 
 Most resin slicers can hollow and punch holes for you, and it's usually easier there than in a sculpting app.
 
