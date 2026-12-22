@@ -1,0 +1,68 @@
+{
+ "remesh": [
+  {
+   "voxel_mm": 4,
+   "faces": 1534,
+   "miss_mm": 2.874
+  },
+  {
+   "voxel_mm": 2,
+   "faces": 6492,
+   "miss_mm": 1.215
+  },
+  {
+   "voxel_mm": 1,
+   "faces": 26252,
+   "miss_mm": 0.606
+  },
+  {
+   "voxel_mm": 0.5,
+   "faces": 105544,
+   "miss_mm": 0.275
+  }
+ ],
+ "decimate": [
+  {
+   "ratio": 1.0,
+   "tris": 166854,
+   "miss_mm": 0.0,
+   "stl_mb": 8.34
+  },
+  {
+   "ratio": 0.5,
+   "tris": 83426,
+   "miss_mm": 0.005,
+   "stl_mb": 4.17
+  },
+  {
+   "ratio": 0.25,
+   "tris": 41712,
+   "miss_mm": 0.02,
+   "stl_mb": 2.09
+  },
+  {
+   "ratio": 0.1,
+   "tris": 16684,
+   "miss_mm": 0.059,
+   "stl_mb": 0.83
+  },
+  {
+   "ratio": 0.05,
+   "tris": 8342,
+   "miss_mm": 0.109,
+   "stl_mb": 0.42
+  },
+  {
+   "ratio": 0.02,
+   "tris": 3336,
+   "miss_mm": 0.244,
+   "stl_mb": 0.17
+  },
+  {
+   "ratio": 0.01,
+   "tris": 1668,
+   "miss_mm": 0.487,
+   "stl_mb": 0.08
+  }
+ ]
+}
